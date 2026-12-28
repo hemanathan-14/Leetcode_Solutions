@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/hemanathan-14/Leetcode_Solutions/tree/master/0560-subarray-sum-equals-k) |
 | [0724-find-pivot-index](https://github.com/hemanathan-14/Leetcode_Solutions/tree/master/0724-find-pivot-index) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/hemanathan-14/Leetcode_Solutions/tree/master/0852-peak-index-in-a-mountain-array) |
+| [1191-k-concatenation-maximum-sum](https://github.com/hemanathan-14/Leetcode_Solutions/tree/master/1191-k-concatenation-maximum-sum) |
 ## Hash Table
 |  |
 | ------- |
@@ -112,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/hemanathan-14/Leetcode_Solutions/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/hemanathan-14/Leetcode_Solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0435-non-overlapping-intervals](https://github.com/hemanathan-14/Leetcode_Solutions/tree/master/0435-non-overlapping-intervals) |
+| [1191-k-concatenation-maximum-sum](https://github.com/hemanathan-14/Leetcode_Solutions/tree/master/1191-k-concatenation-maximum-sum) |
 ## Stack
 |  |
 | ------- |
