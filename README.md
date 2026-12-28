@@ -45,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0007-reverse-integer](https://github.com/hemanathan-14/Leetcode_Solutions/tree/master/0007-reverse-integer) |
 | [0189-rotate-array](https://github.com/hemanathan-14/Leetcode_Solutions/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/hemanathan-14/Leetcode_Solutions/tree/master/0204-count-primes) |
+| [0412-fizz-buzz](https://github.com/hemanathan-14/Leetcode_Solutions/tree/master/0412-fizz-buzz) |
 | [0507-perfect-number](https://github.com/hemanathan-14/Leetcode_Solutions/tree/master/0507-perfect-number) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/hemanathan-14/Leetcode_Solutions/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 ## Enumeration
@@ -98,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0242-valid-anagram](https://github.com/hemanathan-14/Leetcode_Solutions/tree/master/0242-valid-anagram) |
+| [0412-fizz-buzz](https://github.com/hemanathan-14/Leetcode_Solutions/tree/master/0412-fizz-buzz) |
 ## Union-Find
 |  |
 | ------- |
@@ -168,4 +170,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0142-linked-list-cycle-ii](https://github.com/hemanathan-14/Leetcode_Solutions/tree/master/0142-linked-list-cycle-ii) |
+## Simulation
+|  |
+| ------- |
+| [0412-fizz-buzz](https://github.com/hemanathan-14/Leetcode_Solutions/tree/master/0412-fizz-buzz) |
 <!---LeetCode Topics End-->
