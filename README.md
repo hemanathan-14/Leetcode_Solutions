@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0852-peak-index-in-a-mountain-array](https://github.com/hemanathan-14/Leetcode_Solutions/tree/master/0852-peak-index-in-a-mountain-array) |
 | [1191-k-concatenation-maximum-sum](https://github.com/hemanathan-14/Leetcode_Solutions/tree/master/1191-k-concatenation-maximum-sum) |
 | [1480-running-sum-of-1d-array](https://github.com/hemanathan-14/Leetcode_Solutions/tree/master/1480-running-sum-of-1d-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/hemanathan-14/Leetcode_Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Hash Table
 |  |
 | ------- |
@@ -41,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/hemanathan-14/Leetcode_Solutions/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/hemanathan-14/Leetcode_Solutions/tree/master/0242-valid-anagram) |
 | [0560-subarray-sum-equals-k](https://github.com/hemanathan-14/Leetcode_Solutions/tree/master/0560-subarray-sum-equals-k) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/hemanathan-14/Leetcode_Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Math
 |  |
 | ------- |
@@ -104,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/hemanathan-14/Leetcode_Solutions/tree/master/0049-group-anagrams) |
 | [0242-valid-anagram](https://github.com/hemanathan-14/Leetcode_Solutions/tree/master/0242-valid-anagram) |
 | [0412-fizz-buzz](https://github.com/hemanathan-14/Leetcode_Solutions/tree/master/0412-fizz-buzz) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/hemanathan-14/Leetcode_Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Union-Find
 |  |
 | ------- |
@@ -138,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/hemanathan-14/Leetcode_Solutions/tree/master/0169-majority-element) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/hemanathan-14/Leetcode_Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
