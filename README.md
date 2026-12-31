@@ -182,4 +182,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0412-fizz-buzz](https://github.com/hemanathan-14/Leetcode_Solutions/tree/master/0412-fizz-buzz) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/hemanathan-14/Leetcode_Solutions/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
